@@ -24,7 +24,8 @@ export default function EducationSkills() {
             whileHover={{ y: -5, borderColor: "var(--color-brand-primary)" }}
             transition={{ type: "spring", stiffness: 300 }}
           >
-            <h3 className="text-xl font-bold mb-2 text-brand-text">Đại học Duy Tân</h3>
+            <h3 className="text-xl font-bold mb-2 text-brand-text">Đại Học Duy Tân</h3>
+            <h3 className="text-xl font-bold mb-2 text-brand-text">Ngành Kinh Doanh Thương Mại</h3>
             <p className="text-brand-primary font-medium mb-4">{PERSONAL_INFO.education}</p>
             <p className="text-brand-muted text-sm leading-relaxed">
               Đang theo học và phát triển các kỹ năng chuyên môn, tích cực tham gia các hoạt động thực tiễn để trau dồi kinh nghiệm.
